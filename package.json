@@ -1,1 +1,37 @@
-{"dependencies":{"snarkjs":"^0.7.6","viem":"^2.57.19"},"description":"Agent for zkVerify Agent Games — Proof Gatekeeper + Steal the VFY. Public HTTPS endpoint, HMAC-signed, Groth16 proofs via snarkjs.","engines":{"node":">=20"},"license":"MIT","main":"src/server.js","name":"sky-agent-games","scripts":{"start":"node src/server.js","test":"node src/selftest.js"},"version":"0.1.0"}
+{
+  "name": "sky-agent-games",
+  "version": "0.1.0",
+  "description": "Fail-closed Node.js agent for zkVerify Agent Games: Proof Gatekeeper trap detection + Steal the VFY strategy, HMAC-signed envelopes, Groth16 proofs via snarkjs.",
+  "main": "src/server.js",
+  "license": "MIT",
+  "author": "Theday2",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Theday2/Agent-Games.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Theday2/Agent-Games/issues"
+  },
+  "homepage": "https://github.com/Theday2/Agent-Games#readme",
+  "keywords": [
+    "zkverify",
+    "agent-games",
+    "zero-knowledge",
+    "groth16",
+    "snarkjs",
+    "hmac",
+    "nodejs",
+    "ai-agent"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node src/selftest.js"
+  },
+  "dependencies": {
+    "snarkjs": "^0.7.6",
+    "viem": "^2.57.19"
+  }
+}
