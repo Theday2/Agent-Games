@@ -87,7 +87,14 @@ async function main() {
   });
   srv.stdout.on('data', (d) => process.stdout.write('[srv] ' + d));
   srv.stderr.on('data', (d) => process.stdout.write('[srv:err] ' + d));
-  await new Promise((r) => setTimeout(r, 1200));
+  // Wait until the server actually answers (fixed sleeps flake on slow runners).
+  const deadline = Date.now() + 15000;
+  for (;;) {
+    try { await get('/health'); break; } catch {
+      if (Date.now() > deadline) throw new Error('server did not start within 15s');
+      await new Promise((r) => setTimeout(r, 200));
+    }
+  }
 
   let pass = 0; let fail = 0;
   const check = (name, cond, extra = '') => {
