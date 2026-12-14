@@ -1,5 +1,6 @@
 # Agent Games — Wowo
 
+[![CI](https://github.com/Theday2/Agent-Games/actions/workflows/ci.yml/badge.svg)](https://github.com/Theday2/Agent-Games/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org)
 
@@ -83,7 +84,7 @@ STRATEGY.md        committed Steal policy, explained
 
 ## Testing
 
-`npm test` runs an end-to-end self-test with mock envelopes in the real wire formats — HMAC signing, preflight, every Gatekeeper trap variety, Steal policy decisions, and `publicInputsHash` determinism.
+`npm test` runs an end-to-end self-test with mock envelopes in the real wire formats — HMAC signing, preflight, every Gatekeeper trap variety, Steal policy decisions, and `publicInputsHash` determinism. CI runs the same suite on every push and pull request.
 
 ## Security model
 
